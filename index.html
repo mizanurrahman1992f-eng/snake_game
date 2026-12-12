@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Retro Snake — Arcade Edition</title>
+    <meta name="description" content="Classic retro arcade snake game with pixel graphics, synthesized 8-bit sound effects, and a persistent high score tracker." />
+    <meta property="og:title" content="Retro Snake — Arcade Edition" />
+    <meta property="og:description" content="Classic retro arcade snake game with pixel graphics, synthesized 8-bit sound effects, and a persistent high score tracker." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/x-icon" href="./favicon.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=JetBrains+Mono:wght@400;500;600;700&family=Silkscreen:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-[#0A0E0C] text-[#E6F0EA] antialiased selection:bg-[#22C55E]/30 selection:text-[#86EFAC]">
+    <div id="root"></div>
+    <noscript>
+      <div style="padding:2rem;font-family:monospace;color:#E6F0EA;background:#0A0E0C;">
+        Retro Snake requires JavaScript enabled in your browser.
+      </div>
+    </noscript>
+    <script type="module" src="./src/main.tsx"></script>
+    <script>
+      if (window.location.protocol === 'file:') {
+        window.setTimeout(function () {
+          var root = document.getElementById('root');
+          if (root && root.children.length === 0) {
+            root.innerHTML =
+              '<div style="max-width:520px;margin:4rem auto;padding:1.5rem;border:1px solid #223027;border-radius:12px;background:#111814;color:#E6F0EA;font-family:system-ui,sans-serif;line-height:1.6;">' +
+              '<h1 style="margin:0 0 0.5rem;font-size:1.25rem;color:#4ADE80;">Retro Snake</h1>' +
+              '<p style="margin:0 0 0.75rem;font-size:0.9rem;color:#A5B8AC;">Browsers block ES module scripts when opened directly via <code>file://</code>.</p>' +
+              '<p style="margin:0;font-size:0.85rem;color:#8DA195;">Run <code>npm run dev</code> (or <code>npm run build &amp;&amp; npm run preview</code>) to play locally, or deploy to GitHub Pages.</p>' +
+              '</div>';
+          }
+        }, 600);
+      }
+    </script>
+  </body>
+</html>
+

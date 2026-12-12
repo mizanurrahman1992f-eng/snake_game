@@ -1,0 +1,6 @@
+{
+  "name": "Retro Snake",
+  "description": "Classic retro arcade snake game with pixel graphics, synthesized 8-bit sound effects, and a persistent high score tracker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
